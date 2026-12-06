@@ -1,0 +1,55 @@
+{
+  "_readme": "Edit this file to teach the matcher new vocabulary. No code changes needed. 'synonyms': canonical English word -> alternative spellings / Hindi / local names (multi-word phrases allowed). 'noise_words': words ignored when comparing product names. 'category_hints': extract category (lower-case) -> catalogue Sub-categories that are compatible with it. 'neutral_categories': catalogue Sub-categories/Categories that neither help nor hurt a match (archived / unused listings).",
+
+  "synonyms": {
+    "spinach": ["palak", "पालक"],
+    "mint": ["pudina", "pudhina", "पुदीना"],
+    "cauliflower": ["gobi", "gobhi", "phool gobi", "phoolgobi", "phul gobi", "फूलगोभी", "फूल गोभी"],
+    "cabbage": ["patta gobi", "pattagobi", "band gobi", "पत्तागोभी"],
+    "capsicum": ["shimla mirch", "shimlamirch", "bell pepper", "शिमला मिर्च"],
+    "banana": ["kela", "kele", "केला"],
+    "papaya": ["papita", "पपीता"],
+    "beetroot": ["beet", "chukandar", "चुकंदर"],
+    "lettuce": ["salad patta", "salad leaf"],
+    "coriander": ["dhaniya", "cilantro", "धनिया"],
+    "tomato": ["tamatar", "टमाटर"],
+    "potato": ["aloo", "आलू"],
+    "onion": ["pyaz", "pyaaz", "प्याज"],
+    "carrot": ["gajar", "गाजर"],
+    "cucumber": ["kheera", "kakdi", "खीरा"],
+    "bottle gourd": ["lauki", "dudhi", "लौकी"],
+    "ridge gourd": ["turai", "jhingi", "तोरी"],
+    "brinjal": ["eggplant", "aubergine", "baingan", "बैंगन"],
+    "okra": ["bhindi", "ladyfinger", "lady finger", "भिंडी"],
+    "peas": ["matar", "मटर"],
+    "ginger": ["adrak", "अदरक"],
+    "garlic": ["lahsun", "लहसुन"],
+    "lemon": ["nimbu", "नींबू"],
+    "guava": ["amrud", "अमरूद"],
+    "pomegranate": ["anar", "अनार"],
+    "chilli": ["chili", "chilly", "mirch", "mirchi", "मिर्च"],
+    "pumpkin": ["kaddu", "कद्दू"],
+    "radish": ["mooli", "मूली"],
+    "sapota": ["chikoo", "chiku", "चीकू"],
+    "watermelon": ["tarbooz", "तरबूज"],
+    "coconut": ["nariyal", "नारियल"],
+    "drumstick": ["sahjan", "सहजन"],
+    "leaf": ["leaves", "leave"]
+  },
+
+  "noise_words": [
+    "natural", "naturally", "fresh", "organic", "approx", "approximately", "pc", "pcs", "piece", "pieces",
+    "nos", "no", "for", "the", "of", "and", "with", "from", "in", "a", "an", "to", "or",
+    "day", "after", "delivery", "mon", "tue", "wed", "thu", "fri", "sat", "sun", "weekly",
+    "offer", "rs", "kg", "gm", "gms", "gram", "ltr", "ml", "copy"
+  ],
+
+  "category_hints": {
+    "vegetables": ["vegetables", "leafy vegetables", "salads"],
+    "leafy vegetables": ["leafy vegetables", "vegetables", "salads"],
+    "salads": ["salads", "leafy vegetables", "vegetables"],
+    "fruits": ["fruits"]
+  },
+
+  "neutral_categories": ["not used"]
+}
